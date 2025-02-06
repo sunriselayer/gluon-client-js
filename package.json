@@ -1,6 +1,6 @@
 {
   "name": "@sunriselayer/gluon-client",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "publishConfig": {
     "access": "public"
   },
@@ -38,6 +38,7 @@
   },
   "dependencies": {
     "@bufbuild/protobuf": "^2.2.2",
-    "axios": "^1.7.9"
+    "axios": "^1.7.9",
+    "decimal.js": "^10.5.0"
   }
 }
